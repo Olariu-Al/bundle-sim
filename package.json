@@ -1,0 +1,22 @@
+{
+  "name": "bundle-sim",
+  "version": "1.0.0",
+  "description": "Dry-run a multi-step testnet bundle (wrap, approve, swap) with 1Claw simulate-bundle: gas and revert reason per step, zero signatures",
+  "scripts": {
+    "test": "tsx --test test/*.test.ts",
+    "setup": "tsx --env-file=.env scripts/setup.ts",
+    "sim": "tsx --env-file=.env src/cli.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@1claw/sdk": "^0.63.21",
+    "viem": "^2.58.13"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
